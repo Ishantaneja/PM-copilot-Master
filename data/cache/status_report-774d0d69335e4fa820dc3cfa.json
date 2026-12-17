@@ -1,0 +1,15 @@
+{
+  "headline": "The project is currently Red due to delays in completing initial setup tasks.",
+  "summary": "Work has not commenced on the foundational tenant setup and Entra ID integration tasks. The team requires immediate access permissions and site details from Meridian Care to start delivery and mitigate schedule risks.",
+  "next_steps": [
+    "Complete Project Kickoff and Tenant Setup upon receiving access",
+    "Establish connection to the four SharePoint sites",
+    "Implement Entra ID Sign-in functionality",
+    "Begin building the initial HR and IT topics"
+  ],
+  "asks_of_client": [
+    "Rahul to share the SharePoint site list",
+    "Rahul to grant read access to the SharePoint sites to the supplier team",
+    "Client PM to decide on requested additional HR team training session under clause 2.8"
+  ]
+}

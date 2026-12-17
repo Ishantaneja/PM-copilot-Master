@@ -1,0 +1,8 @@
+[
+  {
+    "name": "no_change",
+    "args": {
+      "reason": "The PM update does not specify which tasks should be set to in_progress or blocked, so no changes can be applied to the plan."
+    }
+  }
+]

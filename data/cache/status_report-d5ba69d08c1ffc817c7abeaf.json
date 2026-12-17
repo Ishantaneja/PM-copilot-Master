@@ -1,0 +1,12 @@
+{
+  "headline": "The project is currently Red due to a critical path block on connecting SharePoint sites.",
+  "summary": "Project progress is halted as connecting SharePoint sites remains blocked waiting on client IT approvals. Work cannot proceed to downstream tasks such as Entra ID sign-in implementation and building HR and IT topics until these permissions are granted.",
+  "next_steps": [
+    "Escalate permission requests with the client IT team for the SharePoint connection",
+    "Prepare the environment for Entra ID sign-in implementation once unblocked",
+    "Finalize topic structures for HR and IT content"
+  ],
+  "asks_of_client": [
+    "Client IT Lead must approve and grant necessary permissions for Connect Four SharePoint Sites to unblock the critical path"
+  ]
+}

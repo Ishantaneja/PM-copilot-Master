@@ -1,0 +1,13 @@
+{
+  "headline": "The Knowledge Base Copilot project is currently red due to missed initial deadlines for environment setup and project kickoff.",
+  "summary": "No tasks have been completed yet, and initial setup tasks including Project Kickoff and Environment Alignment as well as Copilot Studio Environment and Entra ID Auth Setup are overdue. The team needs to address these delays immediately to get back on track for the target deadline.",
+  "next_steps": [
+    "Complete Project Kickoff and Environment Alignment",
+    "Perform Copilot Studio Environment and Entra ID Auth Setup",
+    "Connect SharePoint Knowledge Sources",
+    "Build HR and IT Copilot Topics"
+  ],
+  "asks_of_client": [
+    "Review and approve the delayed project kickoff and environment setup items with Meridian Care Hospitals."
+  ]
+}
